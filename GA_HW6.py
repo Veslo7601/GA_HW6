@@ -7,7 +7,7 @@ from langgraph.store.memory import InMemoryStore
 from langgraph.config import get_store
 
 from pydantic import BaseModel, Field
-from typing import Optional, Type
+from typing import Type
 
 from dotenv import load_dotenv
 
